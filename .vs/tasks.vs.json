@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "task-LInerLIstFirst260318",
+      "appliesTo": "Project/LinerList/LInerLIstFirst260318.cpp",
+      "type": "launch"
+    }
+  ]
+}
