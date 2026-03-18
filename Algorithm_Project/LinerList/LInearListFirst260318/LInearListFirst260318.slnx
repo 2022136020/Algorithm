@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LInearListFirst260318/LInearListFirst260318.vcxproj" />
+  <Project Path="LInearLIstInsert0318/LInearLIstInsert0318.vcxproj" />
+</Solution>
