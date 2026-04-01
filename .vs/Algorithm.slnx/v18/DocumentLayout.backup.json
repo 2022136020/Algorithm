@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Algorithm\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -31,6 +35,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "listS.h",
+              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.h",
+              "RelativeDocumentMoniker": "Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.h",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.h",
+              "RelativeToolTip": "Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-29T05:10:17.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "listS.c",
               "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.c",
               "RelativeDocumentMoniker": "Algorithm_Project\\LinerList\\LInearListFirst260318\\LInearLIstInsert0318\\listS.c",
@@ -43,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "linearListEx.c",
               "DocumentMoniker": "C:\\Algorithm\\Project\\PointerEx260311\\linearListEx.c",
               "RelativeDocumentMoniker": "Project\\PointerEx260311\\linearListEx.c",
@@ -54,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "LInerLIstFirst260318.cpp",
               "DocumentMoniker": "C:\\Algorithm\\Project\\PointerEx260311\\LInerLIstFirst260318.cpp",
               "RelativeDocumentMoniker": "Project\\PointerEx260311\\LInerLIstFirst260318.cpp",
