@@ -50,8 +50,7 @@ void insertFirstNode(linkedList_h* L, char* x) {
 }
 
 // 노드를 pre 뒤에 삽입하는 연산
-void insertMiddleNode(linkedList_h* L,
-    listNode* pre, char* x) {
+void insertMiddleNode(linkedList_h* L, listNode* pre, char* x) {
     listNode* newNode = 0;
     newNode = (listNode*)malloc(sizeof(listNode));
     strcpy(newNode->data, x);
