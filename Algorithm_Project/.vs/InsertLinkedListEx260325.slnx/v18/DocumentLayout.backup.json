@@ -34,9 +34,9 @@
               "Title": "insertLinkedList.c",
               "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\InsertLinkedListEx260325\\insertLinkedList.c",
               "RelativeDocumentMoniker": "InsertLinkedListEx260325\\insertLinkedList.c",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\InsertLinkedListEx260325\\insertLinkedList.c",
-              "RelativeToolTip": "InsertLinkedListEx260325\\insertLinkedList.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAATAAAAAAAAAA==",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\InsertLinkedListEx260325\\insertLinkedList.c*",
+              "RelativeToolTip": "InsertLinkedListEx260325\\insertLinkedList.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-03-24T22:03:17.278Z",
               "EditorCaption": ""
@@ -53,11 +53,32 @@
               "RelativeDocumentMoniker": "InsertLinkedListEx260325\\insertLinkedListMain.c",
               "ToolTip": "C:\\Algorithm\\Algorithm_Project\\InsertLinkedListEx260325\\insertLinkedListMain.c",
               "RelativeToolTip": "InsertLinkedListEx260325\\insertLinkedListMain.c",
-              "ViewState": "AgIAAAsAAAAAAAAAAADwvxQAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-03-24T22:04:17.815Z",
               "EditorCaption": ""
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "79a4cc3c-863e-4fd3-a055-da5fa1a3b098",
+        "Display": 0,
+        "X": 894,
+        "Y": 71,
+        "Width": 1226,
+        "Height": 570,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -66,9 +87,10 @@
               "RelativeDocumentMoniker": "InsertLinkedListEx260325\\insertLinkedList.h",
               "ToolTip": "C:\\Algorithm\\Algorithm_Project\\InsertLinkedListEx260325\\insertLinkedList.h",
               "RelativeToolTip": "InsertLinkedListEx260325\\insertLinkedList.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-03-24T22:01:14.23Z"
+              "WhenOpened": "2026-03-24T22:01:14.23Z",
+              "EditorCaption": ""
             }
           ]
         }
