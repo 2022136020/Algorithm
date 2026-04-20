@@ -96,3 +96,29 @@ listNode* searchNode(linkedList_h* CL, char* x) {
 	} while (temp != CL->head);
 	return NULL;
 }
+
+
+
+listNode* searchNode(linkedList_h* CL, char* x) {
+	listNode* temp;
+	temp = CL->head;
+	if (temp == NULL) {
+		return NULL;
+	}
+	else if (temp->link == temp) {
+		if (strcmp(temp->data, x) == 0) return temp;
+		else return NULL;
+	}
+	if (strcmp(temp->data, x) == 0) return temp;
+	temp = temp->link;
+
+	while (temp != CL->head) {
+		if (strcmp(temp->data, x) == 0) return temp;
+		else temp = temp->link;
+	}
+
+	
+	return NULL;
+}
+
+

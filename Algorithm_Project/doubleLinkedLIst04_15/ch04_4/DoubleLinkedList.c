@@ -68,3 +68,23 @@ listNode* searchNode(linkedList_h* DL, char* x) {
 	}
 	return temp;
 }
+
+void insertBeforeNode(linkedList_h* DL, listNode* target, char* x) {
+	listNode* newNode;
+	listNode* temp;
+	newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	if (target == DL->head) {
+		newNode->rlink = target;
+		target->llink = newNode;
+		newNode->llink = NULL;
+		DL->head = newNode;
+	}
+	else {
+		temp = target->llink;
+		newNode->rlink = target;
+		target->llink = newNode;
+		newNode->llink = temp;
+		temp->rlink = newNode;
+	}
+};

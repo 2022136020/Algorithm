@@ -27,7 +27,16 @@ int main(void) {
 	p = searchNode(DL, "수"); insertNode(DL, p, "금");
 	printList(DL); 
 
-	printf("\n(5) 이중 연결 리스트에서 [수] 노드 삭제하기! \n");
+	printf("\n(5) 이중 연결 리스트에서 [수] 노드 앞에 [화] 노드 삽입하기! \n");
+	p = searchNode(DL, "수"); insertBeforeNode(DL, p, "화");
+	printList(DL);
+
+	printf("\n(6) 이중 연결 리스트에서 [금] 노드 앞에 [목] 노드 삽입하기! \n");
+	p = searchNode(DL, "금"); insertBeforeNode(DL, p, "목");
+	printList(DL);
+
+
+	printf("\n(7) 이중 연결 리스트에서 [수] 노드 삭제하기! \n");
 	p = searchNode(DL, "수");  deleteNode(DL, p);
 	printList(DL); 
 

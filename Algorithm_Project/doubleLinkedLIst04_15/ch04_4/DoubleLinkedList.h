@@ -17,3 +17,4 @@ void printList(linkedList_h* DL);
 void insertNode(linkedList_h* DL, listNode* pre, char* x);
 void deleteNode(linkedList_h* DL, listNode* old);
 listNode* searchNode(linkedList_h* DL, char* x);
+void insertBeforeNode(linkedList_h* DL, listNode* target, char* x);
