@@ -1,0 +1,271 @@
+linkedList_h* createLinkedList_h(void){
+
+	linkedLIst_h* L = (linkedLIst_h*)malloc(sizeof(linkedList_h));
+	L->head = NULL;
+}
+
+int insertElement(int L[], int n, int x) {
+    int num = n;
+    int count = 0;
+    for (int i = 0; i < n; i++) {
+        if (L[i] > x) {
+            num = i;
+            break;
+        }
+    }
+    for (int i = n-1; i >= num; i--) {
+        L[i+1] = L[i];
+        count++;
+    }
+    L[num] = x;
+    return count;
+}
+
+int deleteElement(int L[], int n, int x) {
+    int count = 0;
+    int num = -1;
+    for (int i = 0; i < n; i++) {
+        if (L[i] == x) {
+            num = i;
+            break;
+        }
+    }
+    if (num == -1) return n;
+    for (int i = num; i < n; i++) {
+        L[i] = L[i+1];
+        count++;
+    }
+    return count;
+}
+
+int countNode(linkedList_h* L){
+	int count = 0;
+	listNode* temp = L->head;
+	if(temp==NULL) return count;
+	count = 1;
+	while(temp->link!=NULL) {
+	temp = temp->link;
+	count++;
+	}
+	return count;
+	
+}
+
+void insertFirstNode(linkedList_h* L, const char* x){
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	if( L->head == NULL){
+	L->head = newNode;
+	newNode->link = NULL;
+	return;
+	}
+	newNode->link = L->head;
+	L->head = newNode;
+}
+
+void insertLastNode(linkedList_h* L, const char* x) {
+	listNode* temp = L->head;
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	newNode->link = NULL;
+		
+	if(L->head ==NULL){
+	L->head = newNode;
+	return;
+	}
+	while(temp->link != NULL){
+	temp = temp->link;
+	}
+	temp->link = newNode;
+}
+
+void insertMiddleNode(linkedList_h* L, listNode* pre, const char* x){
+	listNode* temp = L->head;
+	if(temp ==NULL || pre ==NULL ) return;
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	newNode->link = pre->link; 
+	pre->link = newNode;
+
+}
+
+void insertLastNode(linkedList_h* L, const char* x){
+	listNode* temp = L->head;
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	newNode->link = NULL;
+	if(temp == NULL){
+	L->head = newNode;
+	return;
+	}
+	while(temp->link != NULL){
+	temp = temp->link;
+	}
+		
+	temp->link = newNode;
+	
+}
+
+void freeLinkedList_h(linkedList_h* L){
+	listNode* temp = L->head;
+	listNode* node = temp;
+	if(temp == NULL) return;
+	while(temp ->link != NULL){
+	temp = temp->link;
+	free(node);
+	node = temp;
+	}
+	free(node);
+	L->head = NULL;
+}
+	
+	
+void insertFirstNode(linkedList_h* CL, char* x){
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	listNode* temp = CL->head;
+	strcpy(newNode->data, x);
+	if(temp==NULL){
+	CL->head = newNode;
+	newNode->link = CL->head;
+	return;
+	}
+	
+	newNode->link = CL->head;
+	while(temp->link != CL->head){
+	temp = temp->link;
+	}
+	temp->link = newNode;
+	CL->head = newNode;
+}
+
+
+void insertMiddleNode(linkedList_h* CL, listNode* pre, char* x){
+	listNode* temp = CL->head;
+	if(temp == NULL || pre == NULL) return;
+	
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	
+	while(temp != pre){
+	temp = temp->link;
+	}
+	newNode->link = temp->link;
+	temp->link = newNode;
+	
+}
+
+void deleteNode(linkedList_h* CL, listNode* old){
+	listNode* temp = CL->head;
+	if(temp == NULL || old == NULL) return;
+	if(temp == old){
+	while(temp->link != CL->head){
+	temp = temp->link;
+	}
+	temp->link = old->link;
+	CL->head = old->link;
+	free(old);
+	return;
+	}
+
+	
+	while(temp->link != old){
+	temp = temp->link;
+	}
+	temp->link = old->link;
+	free(old);
+	
+
+}
+
+listNode* searchNode(linkedList_h* CL, char* x){
+	listNode* temp = CL->head;
+	if(temp == NULL) return NULL;
+	while(temp->link != CL->head){
+	if(strcmp(temp->data, x)==0) return temp;
+	temp = temp->link;
+	}
+	if(strcmp(temp->data, x)==0) return temp;
+	return NULL;
+	
+}
+
+void insertNode(linkedList_h* DL, listNode* pre, char* x){
+	listNode* temp = DL->head;
+	if(temp == NULL || pre == NULL) return;
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	while(temp != pre){
+	temp = temp -> link;
+	}
+	newNode->llink = pre;
+	newNode->rlink = pre->rlink;
+	if(pre->rlink != NULL) pre->rlink->llink = newNode;
+	pre->rlink = newNode;
+
+}
+
+void deleteNode(linkedList_h* DL, listNode* old){
+	listNode* temp = DL->head;
+	if(temp == NULL || old == NULL) return;
+	if(temp == old){
+	if(temp->rlink != NULL){
+		temp->rlink->llink = NULL;
+		DL->head = temp->rlink;
+		free(old);
+		return;
+	}else if(temp->rlink == NULL){
+		free(old);
+		DL->head = NULL;
+		return;
+	}
+	}
+	while(temp != old){
+		temp = temp->rlink;
+	}
+	if(temp->rlink != NULL){
+		temp->rlink->llink = temp->llink;
+		temp->llink->rlink = temp->rlink;
+		free(old);
+		return;
+	}else{
+		temp->llink->rlink = temp->rlink;
+		free(old);
+		return;
+	}
+}
+
+void insertBeforeNode(linkedList_h* DL, listNode* target, char* x){
+	listNode* temp = DL->head;
+	if(temp==NULL || target ==NULL) return;
+	listNode* newNode = (listNode*)malloc(sizeof(listNode));
+	strcpy(newNode->data, x);
+	newNode->rlink = target;
+	if(temp == target){
+		newNode->llink = NULL;
+		DL->head = newNode;
+		target->llink = newNode;
+		return;
+	}
+	while(temp->rlink != target){
+		temp = temp->rlink;
+	}
+	temp->rlink = newNode;
+	newNode->llink = temp;
+	target->llink = newNode;
+	
+}
+
+void reverseList(linkedList_h* L){
+	listNode* node = L->head;
+	listNode* pre = NULL;
+	listNode* next = NULL;
+	
+	while(node != NULL){
+		next = node->link;
+		node -> link = pre;
+		pre = node;
+		node = next;
+	}
+	L->head = pre;
+}	
+	
