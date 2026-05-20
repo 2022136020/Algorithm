@@ -26,8 +26,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -36,10 +44,8 @@
               "RelativeDocumentMoniker": "Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
               "ToolTip": "C:\\Algorithm\\Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
               "RelativeToolTip": "Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-04-22T07:06:30.317Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-22T07:06:30.317Z"
             },
             {
               "$type": "Document",
@@ -51,8 +57,7 @@
               "RelativeToolTip": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c",
               "ViewState": "AgIAAAsAAAAAAAAAAAAUwCIAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-04-16T14:52:05.113Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-16T14:52:05.113Z"
             },
             {
               "$type": "Document",
@@ -64,8 +69,7 @@
               "RelativeToolTip": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c",
               "ViewState": "AgIAACYAAAAAAAAAAAAUwDoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-04-16T14:31:39.656Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-16T14:31:39.656Z"
             },
             {
               "$type": "Document",
@@ -78,18 +82,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-04-16T14:29:30.685Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             }
           ]
         }
