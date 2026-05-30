@@ -1,0 +1,886 @@
+================================================================
+[트리 - Ch07_TreeExFirst]
+================================================================
+
+=== traversalBT.h ===
+#pragma once
+
+typedef char element;
+
+typedef struct treeNode { // 연결 자료구조로 구성하기 위해 트리의 노드 정의
+	element data;
+	struct treeNode* left;  // 왼쪽 서브 트리에 대한 링크 필드
+	struct treeNode* right; // 오른쪽 서브 트리에 대한 링크 필드
+} treeNode;
+
+treeNode* makeRootNode(element data,
+					treeNode* leftNode,
+					treeNode* rightNode);
+void preorder(treeNode* root);
+void inorder(treeNode* root);
+void postorder(treeNode* root);
+
+=== traversalBT.c ===
+#include <stdio.h>
+#include <stdlib.h>
+#include "traversalBT.h"
+
+// data를 루트 노드로 하여 왼쪽 서브 트리와 오른쪽 서브 트리를 연결하는 연산
+treeNode* makeRootNode(element data,
+	treeNode* leftNode,
+	treeNode* rightNode) {
+	treeNode* root =
+		(treeNode*)malloc(sizeof(treeNode));
+	root->data = data;
+	root->left = leftNode;
+	root->right = rightNode;
+	return root;
+}
+
+// 이진 트리에 대한 전위 순회 연산
+void preorder(treeNode* root) {
+	if (root) {
+		printf("%c", root->data);  //작업D
+		preorder(root->left);       //작업L
+		preorder(root->right);	 //작업R
+	}
+}
+
+// 이진 트리에 대한 중위 순회 연산
+void inorder(treeNode* root) {
+	if (root) {
+		inorder(root->left);        //작업L
+		printf("%c", root->data); //작업D
+		inorder(root->right);      //작업R
+	}
+}
+
+// 이진 트리에 대한 후위 순회 연산
+void postorder(treeNode* root) {
+	if (root) {
+		postorder(root->left);    //작업L
+		postorder(root->right);  //작업R
+		printf("%c", root->data); //작업D
+	}
+}
+
+=== ex7_1.c ===
+#include <stdio.h>
+#include <windows.h>
+#include "traversalBT.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001); //UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	// (A*B-C/D) 수식 이진 트리 만들기
+	treeNode* n7 = makeRootNode('D', NULL, NULL);
+	treeNode* n6 = makeRootNode('C', NULL, NULL);
+	treeNode* n5 = makeRootNode('B', NULL, NULL);
+	treeNode* n4 = makeRootNode('A', NULL, NULL);
+	treeNode* n3 = makeRootNode('/', n6, n7);
+	treeNode* n2 = makeRootNode('*', n4, n5);
+	treeNode* n1 = makeRootNode('-', n2, n3);
+
+	printf("\n preorder : ");
+	preorder(n1);
+
+	printf("\n inorder : ");
+	inorder(n1);
+
+	printf("\n postorder : ");
+	postorder(n1);
+
+	//getchar();
+
+	return 0;
+}
+
+================================================================
+[스택 - Ch5StackEx (순차 스택)]
+================================================================
+
+=== stackS.h ===
+#pragma once
+#define STACK_SIZE 100
+
+typedef int element;        // 스택 원소(element)의 자료형을 int로 정의
+element stack[STACK_SIZE];  // 1차원 배열 스택 선언
+
+int isStackEmpty();
+int isStackFull();
+void push(element item);
+element pop();
+element peek();
+void printStack();
+
+=== stackS.c ===
+#include <stdio.h>
+#include "stackS.h"
+
+int top = -1;
+
+// 스택이 공백 상태인지 확인하는 연산
+int isStackEmpty() {
+	if (top == -1) return 1;
+	else return 0;
+}
+
+// 스택이 포화 상태인지 확인하는 연산
+int isStackFull() {
+	if (top == STACK_SIZE - 1) return 1;
+	else return 0;
+}
+
+// 스택의 top에 원소를 삽입하는 연산
+void push(element item) {
+	if (isStackFull()) {				// 스택이 포화 상태인 경우
+		printf("\n\n Stack is FULL! \n");
+		return;
+	}
+	else stack[++top] = item;	// top을 증가시킨 후 현재 top에 원소 삽입
+}
+
+// 스택의 top에서 원소를 삭제하는 연산
+element pop() {
+	if (isStackEmpty()) {			// 스택이 공백 상태인 경우
+		printf("\n\n Stack is Empty!!\n");
+		return 0;
+	}
+	else return stack[top--];	// 현재 top의 원소를 삭제한 후 top 감소
+}
+
+// 스택의 top 원소를 검색하는 연산
+element peek() {
+	if (isStackEmpty()) {			// 스택이 공백 상태인 경우
+		printf("\n\n Stack is Empty !\n");
+		exit(1);
+	}
+	else return stack[top];		// 현재 top의 원소 확인
+}
+
+// 스택의 원소를 출력하는 연산
+void printStack() {
+	int i;
+	printf("\n STACK [ ");
+	for (i = 0; i <= top; i++)
+		printf("%d ", stack[i]);
+	printf("] ");
+}
+
+=== ex5_1.c ===
+#include <stdio.h>
+#include <windows.h>
+#include "stackS.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001);//UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	element item;
+	printf("\n** 순차 스택 연산 **\n");
+	printStack();
+	push(1);	printStack();		// 1 삽입
+	push(2);  printStack();		// 2 삽입
+	push(3);	printStack();		// 3 삽입
+
+	item = peek();  printStack();	// 현재 top의 원소 출력
+	printf("peek => %d", item);
+
+	item = pop();  printStack();	// 삭제
+	printf("\t pop  => %d", item);
+
+	item = pop();  printStack();	// 삭제
+	printf("\t pop  => %d", item);
+
+	item = pop();  printStack();	// 삭제
+	printf("\t pop  => %d\n", item);
+
+	//getchar();
+	return 0;
+}
+
+================================================================
+[스택 - Ch5_2_StackByLinkedList (연결 스택)]
+================================================================
+
+=== stackL.h ===
+#pragma once
+
+typedef int element;		// 스택 원소(element)의 자료형을 int로 정의
+
+typedef struct  stackNode {	// 스택의 노드를 구조체로 정의
+	element data;
+	struct stackNode* link;
+} stackNode;
+
+stackNode* top;	// 스택의 top 노드를 지정하기 위해 포인터 top 선언
+
+int isStackEmpty();
+void push(element item);
+element pop();
+element peek();
+void printStack();
+
+=== stackL.c ===
+#include <stdio.h>
+#include  <stdlib.h>
+#include "stackL.h"
+
+// 스택이 공백 상태인지 확인하는 연산
+int isStackEmpty() {
+	if (top == NULL) return 1;
+	else return 0;
+}
+
+// 스택의 top에 원소를 삽입하는 연산
+void push(element item) {
+	stackNode* temp = (stackNode*)malloc(sizeof(stackNode));
+
+	temp->data = item;
+	temp->link = top;     // 삽입 노드를 top의 위에 연결
+	top = temp;           // top 위치를 삽입 노드로 이동
+}
+
+// 스택의 top에서 원소를 삭제하는 연산
+element pop() {
+	element item;
+	stackNode* temp = top;
+
+	if (isStackEmpty()) {		// 스택이 공백 리스트인 경우
+		printf("\n\n Stack is empty !\n");
+		return 0;
+	}
+	else {					// 스택이 공백 리스트가 아닌 경우
+		item = temp->data;
+		top = temp->link;	// top 위치를 삭제 노드 아래로 이동
+		free(temp);			// 삭제된 노드의 메모리 반환
+		return item;		// 삭제된 원소 반환
+	}
+}
+
+// 스택의 top 원소를 검색하는 연산
+element peek() {
+	if (isStackEmpty()) {		// 스택이 공백 리스트인 경우
+		printf("\n\n Stack is empty !\n");
+		return 0;
+	}
+	else {					// 스택이 공백 리스트가 아닌 경우
+		return(top->data);  // 현재 top의 원소 반환
+	}
+}
+
+// 스택의 원소를 top에서 bottom 순서로 출력하는 연산
+void printStack() {
+	stackNode* p = top;
+	printf("\n STACK [ ");
+	while (p) {
+		printf("%d ", p->data);
+		p = p->link;
+	}
+	printf("] ");
+}
+
+=== ex5_2.c ===
+#include <stdio.h>
+#include <windows.h>
+#include "stackL.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001); //UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	element item = 0;
+	top = NULL;
+	printf("\n** 연결 스택 연산 **\n");
+	printStack();
+
+	push(1);    printStack();		// 1 삽입
+	push(2);    printStack();		// 2 삽입
+	push(3);	  printStack();		// 3 삽입
+
+	item = peek(); printStack();	// 현재 top의 원소 출력
+	printf("peek => %d", item);
+
+	item = pop();  printStack();	// 삭제
+	printf("\t pop  => %d", item);
+
+	item = pop();  printStack();	// 삭제
+	printf("\t pop  => %d", item);
+
+	item = pop();  printStack();	// 삭제
+	printf("\t pop  => %d\n", item);
+
+	//getchar();
+
+	return 0;
+}
+
+================================================================
+[큐 - SequentialQueue (순차 큐)]
+================================================================
+
+=== queueS.h ===
+#pragma once
+
+#define Q_SIZE 4
+typedef char element; // 큐 원소(element)의 자료형을 char로 정의
+
+typedef struct {
+	element queue[Q_SIZE]; // 1차원 배열 큐 선언
+	int front, rear;
+} QueueType;
+
+QueueType* createQueue();
+int isQueueEmpty(QueueType* Q);
+int isQueueFull(QueueType* Q);
+void enQueue(QueueType* Q, element item);
+element deQueue(QueueType* Q);
+element peekQ(QueueType* Q);
+void printQ(QueueType* Q);
+
+=== queueS.c ===
+#include <stdio.h>
+#include <stdlib.h>
+#include "queueS.h"
+
+// 공백 순차 큐를 생성하는 연산
+QueueType* createQueue() {
+	QueueType* Q;
+	Q = (QueueType*)malloc(sizeof(QueueType));
+	Q->front = -1;	// front 초깃값 설정
+	Q->rear = -1;	// rear 초깃값 설정
+	return Q;
+}
+
+// 순차 큐가 공백 상태인지 검사하는 연산
+int isQueueEmpty(QueueType* Q) {
+	if (Q->front == Q->rear) {
+		printf(" Queue is empty! \n\t ");
+		return 1;
+	}
+	else return 0;
+}
+
+// 순차 큐가 포화 상태인지 검사하는 연산
+int isQueueFull(QueueType* Q) {
+	if (Q->rear == Q_SIZE - 1) {
+		printf(" Queue is full! \n\t ");
+		return 1;
+	}
+	else return 0;
+}
+
+// 순차 큐의 rear에 원소를 삽입하는 연산
+void enQueue(QueueType* Q, element item) {
+	if (isQueueFull(Q)) return;  // 포화 상태이면, 삽입 연산 중단
+	else {
+		Q->rear++;
+		Q->queue[Q->rear] = item;
+	}
+}
+
+// 순차 큐의 front에서 원소를 삭제하는 연산
+element deQueue(QueueType* Q) {
+	if (isQueueEmpty(Q)) return;  // 공백 상태이면, 삭제 연산 중단
+	else {
+		Q->front++;
+		return Q->queue[Q->front];
+	}
+}
+
+// 순차 큐의 가장 앞에 있는 원소를 검색하는 연산
+element peekQ(QueueType* Q) {
+	if (isQueueEmpty(Q)) return; // 공백 상태이면 연산 중단
+	else return Q->queue[Q->front + 1];
+}
+
+// 순차 큐의 원소를 출력하는 연산
+void printQ(QueueType* Q) {
+	int i;
+	printf(" Queue : [");
+	for (i = Q->front + 1; i <= Q->rear; i++)
+		printf("%3c", Q->queue[i]);
+	printf(" ]");
+}
+
+=== sequentialQueue.c ===
+#include <stdio.h>
+#include <windows.h>
+#include "queueS.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001); //UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	QueueType* Q1 = createQueue();  // 큐 생성
+	element data;
+	printf("\n ***** 순차 큐 연산 ***** \n");
+	printf("\n 삽입 A>>");  enQueue(Q1, 'A'); printQ(Q1);
+	printf("\n 삽입 B>>");  enQueue(Q1, 'B'); printQ(Q1);
+	printf("\n 삽입 C>>");  enQueue(Q1, 'C'); printQ(Q1);
+	data = peekQ(Q1);    printf(" peek item : %c \n", data);
+	printf("\n 삭제  >>");  data = deQueue(Q1); printQ(Q1);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n 삭제  >>");  data = deQueue(Q1); printQ(Q1);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n 삭제  >>");  data = deQueue(Q1); printQ(Q1);
+	printf("\t\t삭제 데이터: %c", data);
+
+	printf("\n 삽입 D>>");  enQueue(Q1, 'D'); printQ(Q1);
+	printf("\n 삽입 E>>");  enQueue(Q1, 'E'); printQ(Q1);
+
+	//getchar();
+
+	return 0;
+}
+
+================================================================
+[큐 - CircularQueueSeq (원형 큐)]
+================================================================
+
+=== cQueueS.h ===
+#pragma once
+#define cQ_SIZE  4
+
+typedef char element;		// 큐 원소(element)의 자료형을 char로 정의
+
+typedef struct {
+	element queue[cQ_SIZE];	// 1차원 배열 큐 선언
+	int front, rear;
+} QueueType;
+
+QueueType* createCQueue();
+int isCQueueEmpty(QueueType* cQ);
+int isCQueueFull(QueueType* cQ);
+void enCQueue(QueueType* cQ, element item);
+element deCQueue(QueueType* cQ);
+element peekCQ(QueueType* cQ);
+void printCQ(QueueType* cQ);
+
+=== cQueueS.c ===
+#include <stdio.h>
+#include <stdlib.h>
+#include "cQueueS.h"
+
+QueueType* createCQueue() {
+	QueueType* cQ;
+	cQ = (QueueType*)malloc(sizeof(QueueType));
+	cQ->front = 0;       // front 초깃값 설정
+	cQ->rear = 0;        // rear 초깃값 설정
+	return cQ;
+}
+
+// 원형 큐가 공백 상태인지 검사하는 연산
+int isCQueueEmpty(QueueType* cQ) {
+	if (cQ->front == cQ->rear) {
+		printf(" Circular Queue is empty! ");
+		return 1;
+	}
+	else return 0;
+}
+
+// 원형 큐가 포화 상태인지 검사하는 연산
+int isCQueueFull(QueueType* cQ) {
+	if (((cQ->rear + 1) % cQ_SIZE) == cQ->front) {
+		printf("  Circular Queue is full! ");
+		return 1;
+	}
+	else return 0;
+}
+
+// 원형 큐의 rear에 원소를 삽입하는 연산
+void enCQueue(QueueType* cQ, element item) {
+	if (isCQueueFull(cQ))	return;
+	else {
+		cQ->rear = (cQ->rear + 1) % cQ_SIZE;
+		cQ->queue[cQ->rear] = item;
+	}
+}
+
+// 원형 큐의 front에서 원소를 삭제하고 반환하는 연산
+element deCQueue(QueueType* cQ) {
+	if (isCQueueEmpty(cQ)) return;
+	else {
+		cQ->front = (cQ->front + 1) % cQ_SIZE;
+		return cQ->queue[cQ->front];
+	}
+}
+
+// 원형 큐의 가장 앞에 있는 원소를 검색하는 연산
+element peekCQ(QueueType* cQ) {
+	if (isCQueueEmpty(cQ)) exit(1);
+	else return cQ->queue[(cQ->front + 1) % cQ_SIZE];
+}
+
+// 원형 큐의 원소를 출력하는 연산
+void printCQ(QueueType* cQ) {
+	int i, first, last;
+	first = (cQ->front + 1) % cQ_SIZE;
+	last = (cQ->rear + 1) % cQ_SIZE;
+	printf(" Circular Queue : [");
+	i = first;
+	while (i != last) {
+		printf("%3c", cQ->queue[i]);
+		i = (i + 1) % cQ_SIZE;
+	}
+	printf(" ] ");
+}
+
+=== circularQueueSeq.c ===
+#include <stdio.h>
+#include <windows.h>
+#include "cQueueS.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001); //UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	QueueType* cQ = createCQueue();  // 큐 생성
+	element data;
+	printf("\n ***** 원형 큐 연산 ***** \n");
+	printf("\n 삽입 A>>");  enCQueue(cQ, 'A'); printCQ(cQ);
+	printf("\n 삽입 B>>");  enCQueue(cQ, 'B'); printCQ(cQ);
+	printf("\n 삽입 C>>");  enCQueue(cQ, 'C'); printCQ(cQ);
+	data = peekCQ(cQ);    printf(" peek item : %c \n", data);
+	printf("\n 삭제  >>");  data = deCQueue(cQ); printCQ(cQ);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n 삭제  >>");  data = deCQueue(cQ); printCQ(cQ);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n 삭제  >>");  data = deCQueue(cQ); printCQ(cQ);
+	printf("\t\t삭제 데이터: %c", data);
+	printf("\n 삽입 D>>");  enCQueue(cQ, 'D'); printCQ(cQ);
+	printf("\n 삽입 E>>");  enCQueue(cQ, 'E'); printCQ(cQ);
+
+	//getchar();
+	return 0;
+}
+
+================================================================
+[큐 - DeQueueEx (데크 - 이중 연결 리스트)]
+================================================================
+
+=== deQue.h ===
+#pragma once
+typedef char element;	// 데크 원소(element)의 자료형을 char로 정의
+
+typedef struct DQNode {	// 이중 연결 리스트 데크의 노드 구조를 구조체로 정의
+	element data;
+	struct DQNode* llink;
+	struct DQNode* rlink;
+} DQNode;
+
+typedef struct {       // 데크에서 사용하는 포인터 front와 rear를 구조체로 정의
+	DQNode* front, * rear;
+} DQueType;
+
+DQueType* createDQue();
+int isDeQEmpty(DQueType* DQ);
+void insertFront(DQueType* DQ, element item);
+void insertRear(DQueType* DQ, element item);
+element deleteFront(DQueType* DQ);
+element deleteRear(DQueType* DQ);
+element peekFront(DQueType* DQ);
+element peekRear(DQueType* DQ);
+void printDQ(DQueType* DQ);
+
+=== deQue.c ===
+#include <stdio.h>
+#include <stdlib.h>
+#include "deQue.h"
+
+// 공백 데크를 생성하는 연산
+DQueType* createDQue() {
+	DQueType* DQ;
+	DQ = (DQueType*)malloc(sizeof(DQueType));
+	DQ->front = NULL;
+	DQ->rear = NULL;
+	return DQ;
+}
+
+// 데크가 공백 상태인지 검사하는 연산
+int isDeQEmpty(DQueType* DQ) {
+	if (DQ->front == NULL)  return 1;
+	else return 0;
+}
+
+// 데크의 front 앞으로 원소를 삽입하는 연산
+void insertFront(DQueType* DQ, element item) {
+	DQNode* newNode = (DQNode*)malloc(sizeof(DQNode));
+	newNode->data = item;
+	if (isDeQEmpty(DQ)) {   // 데크가 공백 상태인 경우
+		DQ->front = newNode;
+		DQ->rear = newNode;
+		newNode->rlink = NULL;
+		newNode->llink = NULL;
+	}
+	else {
+		DQ->front->llink = newNode;
+		newNode->rlink = DQ->front;
+		newNode->llink = NULL;
+		DQ->front = newNode;
+	}
+}
+
+// 데크의 rear 뒤로 원소를 삽입하는 연산
+void insertRear(DQueType* DQ, element item) {
+	DQNode* newNode = (DQNode*)malloc(sizeof(DQNode));
+	newNode->data = item;
+	if (isDeQEmpty(DQ)) {   // 데크가 공백 상태인 경우
+		DQ->front = newNode;
+		DQ->rear = newNode;
+		newNode->rlink = NULL;
+		newNode->llink = NULL;
+	}
+	else {
+		DQ->rear->rlink = newNode;
+		newNode->rlink = NULL;
+		newNode->llink = DQ->rear;
+		DQ->rear = newNode;
+	}
+}
+
+// 데크의 front 노드를 삭제하고 반환하는 연산
+element deleteFront(DQueType* DQ) {
+	DQNode* old = DQ->front;
+	element item;
+	if (isDeQEmpty(DQ)) {
+		printf("\n Linked deQue is empty! \n");  return;
+	}
+	else {
+		item = old->data;
+		if (DQ->front->rlink == NULL) {
+			DQ->front = NULL;
+			DQ->rear = NULL;
+		}
+		else {
+			DQ->front = DQ->front->rlink;
+			DQ->front->llink = NULL;
+		}
+		free(old);
+		return item;
+	}
+}
+
+// 데크의 rear 노드를 삭제하고 반환하는 연산
+element deleteRear(DQueType* DQ) {
+	DQNode* old = DQ->rear;
+	element item;
+	if (isDeQEmpty(DQ)) {
+		printf("\n Linked deQue is empty! \n"); return;
+	}
+	else {
+		item = old->data;
+		if (DQ->rear->llink == NULL) {
+			DQ->front = NULL;
+			DQ->rear = NULL;
+		}
+		else {
+			DQ->rear = DQ->rear->llink;
+			DQ->rear->rlink = NULL;
+		}
+		free(old);
+		return item;
+	}
+}
+
+// 데크의 front 노드의 데이터 필드를 반환하는 연산
+element peekFront(DQueType* DQ) {
+	element item;
+	if (isDeQEmpty(DQ)) {
+		printf("\n Linked deQue is empty! \n"); return;
+	}
+	else {
+		item = DQ->front->data;
+		return item;
+	}
+}
+
+// 데크의 rear 노드의 데이터 필드를 반환하는 연산
+element peekRear(DQueType* DQ) {
+	element item;
+	if (isDeQEmpty(DQ)) {
+		printf("\n Linked deQue is empty! \n"); return;
+	}
+	else {
+		item = DQ->rear->data;
+		return item;
+	}
+}
+
+// 데크의 front 노드부터 rear 노드까지 출력하는 연산
+void printDQ(DQueType* DQ) {
+	DQNode* temp = DQ->front;
+	printf("DeQue : [");
+	while (temp) {
+		printf("%3c", temp->data);
+		temp = temp->rlink;
+	}
+	printf(" ] ");
+}
+
+=== dequeueEx.c ===
+#include <stdio.h>
+#include <windows.h>
+#include "deQue.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001); //UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	DQueType* DQ1 = createDQue();  // 데크 생성
+	element data;
+	printf("\n ***** 데크 연산 ***** \n");
+	printf("\n front 삽입 A>> ");  insertFront(DQ1, 'A');  printDQ(DQ1);
+	printf("\n front 삽입 B>> ");  insertFront(DQ1, 'B');  printDQ(DQ1);
+	printf("\n rear  삽입 C>> ");  insertRear(DQ1, 'C');  printDQ(DQ1);
+	printf("\n front 삭제  >> ");  data = deleteFront(DQ1);    printDQ(DQ1);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n rear  삭제  >> ");  data = deleteRear(DQ1);     printDQ(DQ1);
+	printf("\t\t삭제 데이터: %c", data);
+	printf("\n rear  삽입 D>> ");  insertRear(DQ1, 'D');  printDQ(DQ1);
+	printf("\n front 삽입 E>> ");  insertFront(DQ1, 'E');  printDQ(DQ1);
+	printf("\n front 삽입 F>> ");  insertFront(DQ1, 'F');  printDQ(DQ1);
+
+	data = peekFront(DQ1);  printf("\n peek Front item : %c \n", data);
+	data = peekRear(DQ1);  printf(" peek Rear item : %c \n", data);
+
+	//getchar();
+	return 0;
+}
+
+================================================================
+[큐 - LinkedQueue (연결 큐)]
+================================================================
+
+=== LinkedQueue.h ===
+#pragma once
+
+typedef char element;     // 연결 큐 원소(element)의 자료형을 char로 정의
+
+typedef struct QNode {    // 연결 큐의 노드를 구조체로 정의
+	element data;
+	struct QNode* link;
+} QNode;
+
+typedef struct {		// 연결 큐에서 사용하는 포인터 front와 rear를 구조체로 정의
+	QNode* front, * rear;
+} LQueueType;
+
+LQueueType* createLinkedQueue();
+int isLQEmpty(LQueueType* LQ);
+void enLQueue(LQueueType* LQ, element item);
+element deLQueue(LQueueType* LQ);
+element peekLQ(LQueueType* LQ);
+void printLQ(LQueueType* LQ);
+
+=== singleLinkedQueue.c ===
+#include <stdio.h>
+#include <stdlib.h>
+#include "LinkedQueue.h"
+
+// 공백 연결 큐를 생성하는 연산
+LQueueType* createLinkedQueue() {
+	LQueueType* LQ;
+	LQ = (LQueueType*)malloc(sizeof(LQueueType));
+	LQ->front = NULL;
+	LQ->rear = NULL;
+	return LQ;
+}
+
+// 연결 큐가 공백 상태인지 검사하는 연산
+int isLQEmpty(LQueueType* LQ) {
+	if (LQ->front == NULL) {
+		printf(" Linked Queue is empty! ");
+		return 1;
+	}
+	else return 0;
+}
+
+// 연결 큐의 rear에 원소를 삽입하는 연산
+void enLQueue(LQueueType* LQ, element item) {
+	QNode* newNode = (QNode*)malloc(sizeof(QNode));
+	newNode->data = item;
+	newNode->link = NULL;
+	if (LQ->front == NULL) {		// 현재 연결 큐가 공백 상태인 경우
+		LQ->front = newNode;
+		LQ->rear = newNode;
+	}
+	else {						// 현재 연결 큐가 공백 상태가 아닌 경우
+		LQ->rear->link = newNode;
+		LQ->rear = newNode;
+	}
+}
+
+// 연결 큐에서 원소를 삭제하고 반환하는 연산
+element deLQueue(LQueueType* LQ) {
+	QNode* old = LQ->front;
+	element item;
+	if (isLQEmpty(LQ))
+		return;
+	else {
+		item = old->data;
+		LQ->front = LQ->front->link;
+		if (LQ->front == NULL)
+			LQ->rear = NULL;
+		free(old);
+		return item;
+	}
+}
+
+// 연결 큐에서 원소를 검색하는 연산
+element peekLQ(LQueueType* LQ) {
+	element item;
+	if (isLQEmpty(LQ)) return;
+	else {
+		item = LQ->front->data;
+		return item;
+	}
+}
+
+// 연결 큐의 원소를 출력하는 연산
+void printLQ(LQueueType* LQ) {
+	QNode* temp = LQ->front;
+	printf(" Linked Queue : [");
+	while (temp) {
+		printf("%3c", temp->data);
+		temp = temp->link;
+	}
+	printf(" ] ");
+}
+
+=== LinkedQueue.c ===
+#include<stdio.h>
+#include <windows.h>
+#include "LinkedQueue.h"
+
+int main(void)
+{
+	SetConsoleOutputCP(65001); //UTF-8,CP는 Code Page의 약자
+	SetConsoleCP(65001); // 입력도 필요하면 설정
+
+	LQueueType* LQ = createLinkedQueue();  // 연결 큐 생성
+	element data;
+	printf("\n ***** 연결 큐 연산 ***** \n");
+	printf("\n 삽입 A>>");  enLQueue(LQ, 'A'); printLQ(LQ);
+	printf("\n 삽입 B>>");  enLQueue(LQ, 'B'); printLQ(LQ);
+	printf("\n 삽입 C>>");  enLQueue(LQ, 'C'); printLQ(LQ);
+	data = peekLQ(LQ);    printf(" peek item : %c \n", data);
+	printf("\n 삭제  >>");  data = deLQueue(LQ); printLQ(LQ);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n 삭제  >>");  data = deLQueue(LQ); printLQ(LQ);
+	printf("\t삭제 데이터: %c", data);
+	printf("\n 삭제  >>");  data = deLQueue(LQ); printLQ(LQ);
+	printf("\t\t삭제 데이터: %c", data);
+	printf("\n 삽입 D>>");  enLQueue(LQ, 'D'); printLQ(LQ);
+	printf("\n 삽입 E>>");  enLQueue(LQ, 'E'); printLQ(LQ);
+
+	//getchar();
+	return 0;
+}

@@ -3,32 +3,12 @@
   "WorkspaceRootPath": "C:\\Algorithm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\dequeueEx.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\SequentialQueue\\DeQueueEx\\dequeueEx.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,89 +30,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "deQue.h",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.h",
-              "RelativeDocumentMoniker": "Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.h",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.h",
-              "RelativeToolTip": "Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-20T01:27:01.612Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "deQue.c",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.c",
-              "RelativeDocumentMoniker": "Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.c",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.c",
-              "RelativeToolTip": "Algorithm_Project\\SequentialQueue\\DeQueueEx\\deQue.c",
+              "Title": "traversalBT.h",
+              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
+              "RelativeDocumentMoniker": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
+              "RelativeToolTip": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-05-20T01:27:00.31Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "dequeueEx.c",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\dequeueEx.c",
-              "RelativeDocumentMoniker": "Algorithm_Project\\SequentialQueue\\DeQueueEx\\dequeueEx.c",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\SequentialQueue\\DeQueueEx\\dequeueEx.c",
-              "RelativeToolTip": "Algorithm_Project\\SequentialQueue\\DeQueueEx\\dequeueEx.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-05-20T01:26:54.662Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "LinkedList.c",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
-              "RelativeDocumentMoniker": "Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
-              "RelativeToolTip": "Algorithm_Project\\exam_list\\Project_Linked\\Project1\\Project1\\LinkedList.c",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-04-22T07:06:30.317Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ex4_4.c",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c",
-              "RelativeDocumentMoniker": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c",
-              "RelativeToolTip": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\ex4_4.c",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCIAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-04-16T14:52:05.113Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DoubleLinkedList.c",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c",
-              "RelativeDocumentMoniker": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c",
-              "RelativeToolTip": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.c",
-              "ViewState": "AgIAACYAAAAAAAAAAAAUwDoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-04-16T14:31:39.656Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DoubleLinkedList.h",
-              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.h",
-              "RelativeDocumentMoniker": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.h",
-              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.h",
-              "RelativeToolTip": "Algorithm_Project\\doubleLinkedLIst04_15\\ch04_4\\DoubleLinkedList.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-04-16T14:29:30.685Z"
+              "WhenOpened": "2026-05-27T02:34:28.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "traversalBT.c",
+              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
+              "RelativeDocumentMoniker": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
+              "RelativeToolTip": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-27T02:34:16.753Z",
+              "EditorCaption": ""
             }
           ]
         }

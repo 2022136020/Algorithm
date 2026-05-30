@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ch07_TreeExFirst/Ch07_TreeExFirst.vcxproj" Id="9c4aeb87-6ae1-4c83-8112-7973c3f5869a" />
+</Solution>
