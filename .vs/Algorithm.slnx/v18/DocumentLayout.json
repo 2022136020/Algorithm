@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Algorithm\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\examFiles\\StackS_1\\StackS_1\\StackS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\examFiles\\StackS_1\\StackS_1\\StackS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -18,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,7 +42,45 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StackS.c",
+              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\examFiles\\StackS_1\\StackS_1\\StackS.c",
+              "RelativeDocumentMoniker": "Algorithm_Project\\examFiles\\StackS_1\\StackS_1\\StackS.c",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\examFiles\\StackS_1\\StackS_1\\StackS.c",
+              "RelativeToolTip": "Algorithm_Project\\examFiles\\StackS_1\\StackS_1\\StackS.c",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-30T07:06:31.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "stackS.h",
+              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.h",
+              "RelativeDocumentMoniker": "Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.h",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.h",
+              "RelativeToolTip": "Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-30T06:06:45.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "stackS.c",
+              "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.c",
+              "RelativeDocumentMoniker": "Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.c",
+              "ToolTip": "C:\\Algorithm\\Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.c",
+              "RelativeToolTip": "Algorithm_Project\\Ch5StackEx\\Ch5StackEx\\stackS.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-30T06:06:41.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "traversalBT.h",
               "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
               "RelativeDocumentMoniker": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
@@ -38,12 +88,11 @@
               "RelativeToolTip": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-27T02:34:28.943Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-27T02:34:28.943Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "traversalBT.c",
               "DocumentMoniker": "C:\\Algorithm\\Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
               "RelativeDocumentMoniker": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
@@ -51,8 +100,7 @@
               "RelativeToolTip": "Algorithm_Project\\Ch07_TreeExFirst\\Ch07_TreeExFirst\\traversalBT.c",
               "ViewState": "AgIAAA8AAAAAAAAAAAAowCQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-05-27T02:34:16.753Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-27T02:34:16.753Z"
             }
           ]
         }
